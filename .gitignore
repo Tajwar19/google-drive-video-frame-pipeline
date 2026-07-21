@@ -1,0 +1,14 @@
+credentials.json
+token.json
+client_secret_*.json
+.env
+.env.*
+download_report.csv
+frame_extraction_report.csv
+*.part
+*.pyc
+__pycache__/
+.venv/
+venv/
+.idea/
+.vscode/
